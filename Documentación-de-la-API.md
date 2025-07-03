@@ -1,0 +1,1 @@
+Para ver la documentación de la API, nos dirigimos a la ruta [api-docs](http://localhost:4000/api-docs)
